@@ -1,14 +1,17 @@
 name: Latest blog post workflow
-on: 
+on:
     schedule:
         - cron: '0 * * * *'
-jobs: 
-    update-readme-with-blog: 
+    workflow_dispatch:
+permissions:
+    contents: write
+jobs:
+    update-readme-with-blog:
         name: Update this repo's README with latest blog posts
         runs-on: ubuntu-latest
-        steps: 
-            - uses: actions/checkout@v2
-            - uses: gautamkrishnar/blog-post-workflow@master
-              with: 
+        steps:
+            - uses: actions/checkout@v4
+            - uses: gautamkrishnar/blog-post-workflow@v1
+              with:
                 max_post_count: "4"
-                feed_list: "https://dev.to/feed/nssk1999, https://medium.com/feed/@nssk1999"
+                feed_list: "https://medium.com/feed/@nssk1999"

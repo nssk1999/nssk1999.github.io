@@ -4,6 +4,11 @@
 
 [![pas](https://img.shields.io/badge/Check%20my%20Portfolio%20Site-nssk1999.github.io-blue)](https://nssk1999.github.io/)
 
+### Latest blog posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
 ##### Things which come in upcomming update
 
 - [ ] Update some new certifications :sweat_smile:
